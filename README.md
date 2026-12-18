@@ -96,6 +96,7 @@ This section provides a detailed understanding of Amazon S3 — how to store, ma
 | 5.10 | [S3 Encryption](./AWS%20Simple%20Storage%20Service(S3)/S3%20Encryption/) | SSE-S3, SSE-KMS, SSE-C, and client-side encryption |
 | 5.11 | [Transfer Acceleration](./AWS%20Simple%20Storage%20Service(S3)/Transfer%20Acceleration/) | Faster uploads using CloudFront edge locations |
 | 5.12 | [S3 ABAC](./AWS%20Simple%20Storage%20Service(S3)/S3%20ABAC/) | Attribute-Based Access Control for dynamic, tag-driven permissions |
+| 5.13 | [S3 Object Lock](./AWS%20Simple%20Storage%20Service(S3)/S3%20Object%20Lock/) | WORM protection, governance mode, compliance mode, retention periods, and legal holds |
 
 ---
 
